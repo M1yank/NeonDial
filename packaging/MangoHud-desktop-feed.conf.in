@@ -1,0 +1,8 @@
+# Optional native MangoHud integration. This config never shows MangoHud itself.
+no_display
+toggle_hud=
+toggle_logging=
+control=desktop-hud-@UID@-%p
+output_folder=@FRAME_DIR@
+log_interval=500
+log_duration=90

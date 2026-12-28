@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.keystate-build.*/
+keystate-watcher
+*.csv
+.env
+settings.ini

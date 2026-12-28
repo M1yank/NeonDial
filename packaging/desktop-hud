@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+
+unit=desktop-hud.service
+case "$(/usr/bin/systemctl --user show --property=ActiveState --value "$unit")" in
+    active|activating|reloading) exec /usr/bin/systemctl --user stop "$unit" ;;
+    *) exec /usr/bin/systemctl --user start "$unit" ;;
+esac

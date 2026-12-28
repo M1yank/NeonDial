@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=NeonDial
+Comment=Toggle a click-through overlay with live system readings
+Icon=utilities-system-monitor
+Exec=@LAUNCHER@
+Terminal=false
+StartupNotify=false
+Categories=System;Monitor;
+X-KDE-Shortcuts=Ctrl+Alt+Shift+O

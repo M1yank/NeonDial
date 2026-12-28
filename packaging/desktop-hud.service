@@ -1,0 +1,10 @@
+[Unit]
+Description=NeonDial hardware overlay
+PartOf=graphical-session.target
+
+[Service]
+Type=exec
+RuntimeDirectory=desktop-hud-frames
+RuntimeDirectoryMode=0700
+Environment=QT_QPA_PLATFORM=wayland
+ExecStart=/usr/bin/python3 %h/.local/share/desktop-hud/hud.py
